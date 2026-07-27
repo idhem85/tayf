@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3D8B8B"/>
+      <stop offset="50%" stop-color="#533483"/>
+      <stop offset="100%" stop-color="#E94560"/>
+    </linearGradient>
+  </defs>
+  <!-- Safe zone for maskable: 80% of size centered = (19,19) to (173,173) -->
+  <rect width="192" height="192" rx="38" fill="#0D1117"/>
+  <circle cx="96" cy="96" r="78" fill="url(#g)" opacity="0.9"/>
+  <circle cx="96" cy="96" r="38" fill="#0D1117"/>
+  <text x="96" y="118" font-family="system-ui,sans-serif" font-size="64" font-weight="700" fill="#3D8B8B" text-anchor="middle">T</text>
+</svg>

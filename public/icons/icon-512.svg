@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3D8B8B"/>
+      <stop offset="50%" stop-color="#533483"/>
+      <stop offset="100%" stop-color="#E94560"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0D1117"/>
+  <rect x="32" y="32" width="448" height="448" rx="80" fill="url(#g)" opacity="0.9"/>
+  <circle cx="256" cy="256" r="100" fill="#0D1117" opacity="0.3"/>
+  <circle cx="256" cy="256" r="80" fill="#0D1117"/>
+  <text x="256" y="330" font-family="system-ui,sans-serif" font-size="192" font-weight="700" fill="#3D8B8B" text-anchor="middle">T</text>
+  <circle cx="188" cy="374" r="16" fill="#3D8B8B"/>
+  <circle cx="236" cy="394" r="16" fill="#533483"/>
+  <circle cx="284" cy="394" r="16" fill="#E94560"/>
+  <circle cx="332" cy="374" r="16" fill="#F2994A"/>
+</svg>

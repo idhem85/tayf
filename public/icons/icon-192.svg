@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3D8B8B"/>
+      <stop offset="50%" stop-color="#533483"/>
+      <stop offset="100%" stop-color="#E94560"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="36" fill="#0D1117"/>
+  <rect x="12" y="12" width="168" height="168" rx="30" fill="url(#g)" opacity="0.9"/>
+  <circle cx="96" cy="96" r="38" fill="#0D1117" opacity="0.3"/>
+  <circle cx="96" cy="96" r="30" fill="#0D1117"/>
+  <text x="96" y="124" font-family="system-ui,sans-serif" font-size="72" font-weight="700" fill="#3D8B8B" text-anchor="middle">T</text>
+  <!-- Color palette dots at bottom -->
+  <circle cx="70" cy="140" r="6" fill="#3D8B8B"/>
+  <circle cx="88" cy="148" r="6" fill="#533483"/>
+  <circle cx="106" cy="148" r="6" fill="#E94560"/>
+  <circle cx="124" cy="140" r="6" fill="#F2994A"/>
+</svg>
