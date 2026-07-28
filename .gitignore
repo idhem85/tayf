@@ -55,6 +55,9 @@ supabase/branch/
 coverage/
 .nyc_output/
 
+# --- Netlify (build artifacts) ---
+.netlify/
+
 # --- Misc ---
 .cache/
 .turbo/

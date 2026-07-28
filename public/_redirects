@@ -1,2 +1,2 @@
-# SPA redirect: all routes serve index.html
-/*    /index.html   200
+# All routes handled by the Nitro SSR function
+/*    /.netlify/functions-internal/server    200!
