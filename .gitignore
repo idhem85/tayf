@@ -12,6 +12,7 @@ build/
 .vite/
 out/
 .next/
+.output/
 
 # --- Environment files ---
 .env

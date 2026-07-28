@@ -9,9 +9,11 @@ function createSupabaseClient() {
   const SUPABASE_PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_PUBLISHABLE_KEY;
 
   if (!SUPABASE_URL || !SUPABASE_PUBLISHABLE_KEY) {
-    throw new Error(
-      'Missing Supabase environment variables. Ensure SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY (or VITE_ prefixed versions) are set in your .env file.'
+    console.warn(
+      '[Supabase] Missing environment variables: VITE_SUPABASE_URL and VITE_SUPABASE_PUBLISHABLE_KEY. ' +
+      'Supabase features (auth, favorites) will be disabled.'
     );
+    return null;
   }
 
   return createClient<Database>(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
@@ -30,6 +32,15 @@ let _supabase: ReturnType<typeof createSupabaseClient> | undefined;
 export const supabase = new Proxy({} as ReturnType<typeof createSupabaseClient>, {
   get(_, prop, receiver) {
     if (!_supabase) _supabase = createSupabaseClient();
+    if (!_supabase) {
+      // Return a chainable no-op proxy when Supabase is not configured
+      // Supports both object access (supabase.auth) and function calls (supabase.from('x'))
+      const noopHandler: ProxyHandler<object> = {
+        get() { return new Proxy(() => Promise.resolve({ data: null, error: null }), noopHandler); },
+        apply() { return Promise.resolve({ data: null, error: null }); },
+      };
+      return new Proxy(() => Promise.resolve({ data: null, error: null }), noopHandler);
+    }
     return Reflect.get(_supabase, prop, receiver);
   },
 });
