@@ -2,13 +2,6 @@
   command = "NITRO_PRESET=netlify npm run build"
   publish = "dist"
 
-# Route all requests to the Nitro SSR function
-[[redirects]]
-  from = "/*"
-  to = "/.netlify/functions-internal/server"
-  status = 200
-  force = true
-
 # Cache headers for static assets
 [[headers]]
   for = "/assets/*"

@@ -1,0 +1,2 @@
+# Route all requests to the Nitro SSR function (with force flag)
+/* /.netlify/functions-internal/server 200!
