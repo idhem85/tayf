@@ -65,7 +65,7 @@ function Index() {
   const isMobile = useIsMobile();
   const mainRef = useRef<HTMLDivElement>(null);
   const { activeSection, setActiveSection, goTo, goNext, goPrev } = useSectionNavigation();
-  const { favorites, isSaved, toggle, remove, clearAll } = useFavorites();
+  const { favorites, isSaved, toggle, remove, rename, clearAll } = useFavorites();
   const isInitialMount = useRef(true);
 
   // Show onboarding on first visit (skip if URL has palette params = shared link)
